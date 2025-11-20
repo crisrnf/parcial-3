@@ -1,0 +1,86 @@
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(252, 252, 252);
+}
+.navbar, .navbar-brand {
+    background-color: rgb(122, 11, 11);
+    color: white;
+    font-family: 'MiFuente', sans-serif;
+}
+.navbar-toggler {
+    background-color: rgb(170, 0, 0);
+    
+}
+.img-fondo img {
+    margin-top: 10vh;
+    width: 100%;
+    height: 70vh; /* ajustá según tu diseño */
+    filter: brightness(0.6); /* sombreado elegante */
+}
+
+.info-ESI {
+    color: white;
+    max-width: 600px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* centra texto */
+    text-align: center;
+    color: white;
+    padding: 20px;
+    line-height: 1.5;
+}
+.titulo-ITS, .titulo-enfermedades{
+    width: 80%;
+    color: rgb(170,0,0);
+    margin: 5vh auto;
+    padding: 20px;
+    text-align: left;
+    font-size: 2rem;
+    font-weight: bold;
+
+    /* SOLO línea abajo */
+    border-bottom: 4px solid rgb(170,0,0);
+
+    /* Quitamos cualquier borde extra por las dudas */
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.texto-ITS {
+    width: 80%;
+    background: rgb(170,0,0);
+    border-radius: 1%;
+    margin: 5vh auto;   /* arriba/abajo 5vh — izquierda/derecha centrado */
+    padding: 20px;      /* opcional, para que el contenido respire */
+}
+
+@font-face {
+  font-family: 'MiFuente';
+  src: url('fuentes/Skytone.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MiFuente';
+  src: url('fuentes/Skytone.otf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+.contenedor-enfermedades {
+    width: 80%;
+    margin: 10vh auto;     /* centrado real */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 5vh;
+    padding: 5vh;
+}
+
+.curables, .tratables{
+    color: rgb(170, 0, 0);
+    text-align: center;
+}
